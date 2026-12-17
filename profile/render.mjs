@@ -16,7 +16,7 @@ const FONT_BOLD_PATH = resolve(
   'node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2'
 );
 
-const ANIM_DURATION = Number(config.animation?.durationSeconds || 12);
+const ANIM_DURATION = Number(config.animation?.durationSeconds || 11);
 
 const esc = (s) =>
   String(s ?? '')
@@ -162,21 +162,21 @@ async function svgDocument(w, h, body, themeName, collectedText, extraCss = '', 
     `.mono{font-family:'JetBrainsMono','JetBrains Mono',monospace}` +
     `.card{fill:${t.card};stroke:${t.border};stroke-width:2}` +
     `.text{fill:${t.text}}.muted{fill:${t.muted}}.accent{fill:${t.squares[3]}}` +
-    `.tile{transform-box:fill-box;transform-origin:center;animation:tileCycle ${d} ease-in-out infinite;animation-delay:var(--d,0s)}` +
-    `.reveal{transform-box:fill-box;transform-origin:center;animation:revealCycle ${d} ease-in-out infinite;animation-delay:var(--d,0s)}` +
-    `.flip{transform-box:fill-box;transform-origin:center;animation:flipCycle ${d} ease-in-out infinite;animation-delay:var(--d,0s)}` +
-    `.drop{transform-box:fill-box;transform-origin:bottom center;animation:dropCycle ${d} ease-in-out infinite;animation-delay:var(--d,0s)}` +
-    `.branch-line{stroke-dasharray:var(--len,280);stroke-dashoffset:0;animation:branchDraw ${d} ease-in-out infinite}` +
-    `.streak-hi{transform-box:fill-box;transform-origin:center;animation:streakPulse ${d} ease-in-out infinite;animation-delay:var(--d,0s)}` +
+    `.tile{transform-box:fill-box;transform-origin:center;animation:tileCycle ${d} ease-in-out infinite}` +
+    `.reveal{transform-box:fill-box;transform-origin:center;animation:revealCycle ${d} ease-in-out infinite}` +
+    `.flip{transform-box:fill-box;transform-origin:center;animation:flipCycle ${d} ease-in-out infinite}` +
+    `.drop{transform-box:fill-box;transform-origin:bottom center;animation:dropCycle ${d} ease-in-out infinite}` +
+    `.branch-line{stroke-dashoffset:0;animation:branchDraw ${d} ease-in-out infinite}` +
+    `.streak-hi{transform-box:fill-box;transform-origin:center;animation:streakPulse ${d} ease-in-out infinite}` +
     `.sweep{animation:lightSweep ${d} ease-in-out infinite}` +
-    `@keyframes tileCycle{0%,4%{opacity:var(--o,1);transform:scale(1)}11%,15%{opacity:.1;transform:scale(.68)}22%{opacity:var(--o,1);transform:scale(1.04)}26%,94%{opacity:var(--o,1);transform:scale(1)}100%{opacity:var(--o,1);transform:scale(1)}}` +
-    `@keyframes revealCycle{0%,4%{opacity:1;transform:scale(1)}11%,15%{opacity:.14;transform:scale(.74)}23%{opacity:1;transform:scale(1.05)}27%,94%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}` +
-    `@keyframes flipCycle{0%,4%{opacity:1;transform:rotateY(0deg) scale(1)}11%,15%{opacity:.12;transform:rotateY(88deg) scale(.92)}24%,94%{opacity:1;transform:rotateY(0deg) scale(1)}100%{opacity:1;transform:rotateY(0deg) scale(1)}}` +
-    `@keyframes dropCycle{0%,4%{opacity:1;transform:translateY(0) scaleY(1)}11%,15%{opacity:0;transform:translateY(-26px) scaleY(.82)}23%{opacity:1;transform:translateY(2px) scaleY(1.02)}27%,94%{opacity:1;transform:translateY(0) scaleY(1)}100%{opacity:1;transform:translateY(0) scaleY(1)}}` +
-    `@keyframes branchDraw{0%,4%{stroke-dashoffset:0}11%,15%{stroke-dashoffset:var(--len,280)}30%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}` +
-    `@keyframes streakPulse{0%,4%{opacity:1;transform:scale(1)}11%,15%{opacity:.15;transform:scale(.72)}24%{opacity:1;transform:scale(1.12)}28%,94%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}` +
-    `@keyframes lightSweep{0%,16%{transform:translateX(-260px);opacity:0}26%{opacity:.55}40%{transform:translateX(920px);opacity:0}100%{transform:translateX(920px);opacity:0}}` +
-    `@media(prefers-reduced-motion:reduce){.tile,.reveal,.flip,.drop,.branch-line,.streak-hi{animation:none!important;opacity:var(--o,1)!important;transform:none!important;stroke-dashoffset:0!important}.sweep{display:none!important}}` +
+    `@keyframes tileCycle{0%,3%{opacity:1;transform:scale(1)}10%,16%{opacity:.08;transform:scale(.62)}26%{opacity:1;transform:scale(1.06)}32%,95%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}` +
+    `@keyframes revealCycle{0%,3%{opacity:1;transform:scale(1)}10%,16%{opacity:.08;transform:scale(.76)}28%{opacity:1;transform:scale(1.04)}34%,95%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}` +
+    `@keyframes flipCycle{0%,3%{opacity:1;transform:rotateY(0deg) scale(1)}10%,16%{opacity:.1;transform:rotateY(88deg) scale(.9)}30%,95%{opacity:1;transform:rotateY(0deg) scale(1)}100%{opacity:1;transform:rotateY(0deg) scale(1)}}` +
+    `@keyframes dropCycle{0%,3%{opacity:1;transform:translateY(0) scaleY(1)}10%,16%{opacity:0;transform:translateY(-28px) scaleY(.8)}28%{opacity:1;transform:translateY(2px) scaleY(1.02)}34%,95%{opacity:1;transform:translateY(0) scaleY(1)}100%{opacity:1;transform:translateY(0) scaleY(1)}}` +
+    `@keyframes branchDraw{0%,3%{stroke-dashoffset:0}10%,16%{stroke-dashoffset:320}36%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}` +
+    `@keyframes streakPulse{0%,3%{opacity:1;transform:scale(1)}10%,16%{opacity:.12;transform:scale(.7)}28%{opacity:1;transform:scale(1.14)}35%,95%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}` +
+    `@keyframes lightSweep{0%,28%{transform:translateX(-260px);opacity:0}40%{opacity:.6}56%{transform:translateX(940px);opacity:0}100%{transform:translateX(940px);opacity:0}}` +
+    `@media(prefers-reduced-motion:reduce){.tile,.reveal,.flip,.drop,.branch-line,.streak-hi{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}.sweep{display:none!important}}` +
     extraCss;
 
   return (
@@ -187,8 +187,8 @@ async function svgDocument(w, h, body, themeName, collectedText, extraCss = '', 
 }
 
 function sq(x, y, size, fill, delay = 0, rx = 2.5, klass = 'tile', opacity = 1, extraAttrs = '', height = size) {
-  const opAttr = opacity !== 1 ? ` style="--d:${r2(delay)}s;--o:${opacity}" opacity="${opacity}"` : ` style="--d:${r2(delay)}s"`;
-  return `<rect class="${klass}" x="${r2(x)}" y="${r2(y)}" width="${r2(size)}" height="${r2(height)}" rx="${r2(rx)}" fill="${fill}"${opAttr}${extraAttrs}/>`;
+  const rect = `<rect class="${klass}" x="${r2(x)}" y="${r2(y)}" width="${r2(size)}" height="${r2(height)}" rx="${r2(rx)}" fill="${fill}" style="animation-delay:${r2(delay)}s"${extraAttrs}/>`;
+  return opacity !== 1 ? `<g opacity="${opacity}">${rect}</g>` : rect;
 }
 
 function txt(x, y, value, size = 14, fillClass = 'text', weight = 400, attrs = '') {
@@ -250,7 +250,7 @@ function renderHeaderCard(themeName, portraitGrids) {
   texts.push(eyebrowLeft, eyebrowRight);
 
   let rightSvg =
-    `<rect x="${rx}" y="44" width="10" height="10" rx="2.5" fill="${t.squares[3]}" class="tile" style="--d:0.05s"/>` +
+    `<rect x="${rx}" y="44" width="10" height="10" rx="2.5" fill="${t.squares[3]}" class="tile" style="animation-delay:0.05s"/>` +
     txt(rx + 18, 53, eyebrowLeft, 11, 'muted', 700, ' letter-spacing="1.2"') +
     txt(1234, 53, eyebrowRight, 11, 'muted', 400, ' text-anchor="end" letter-spacing="1"');
 
@@ -378,17 +378,19 @@ function renderAboutCard(themeName) {
   const lineLen = endY - 102;
 
   // Vertical branch line drawing downward
-  body += `<path class="branch-line" d="M58 102 V${endY}" stroke="${t.squares[2]}" stroke-width="3" stroke-linecap="round" fill="none" style="--len:${lineLen}"/>`;
+  body += `<path class="branch-line" d="M58 102 V${endY}" stroke="${t.squares[2]}" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="${lineLen}" stroke-dashoffset="0"/>`;
 
   commits.forEach((entry, idx) => {
     const y = startY + idx * rowStep;
     const h = shortHash(entry.message);
     const lines = wrapLines(entry.message, 84, 2);
     const dateStr = String(entry.date || '');
+    const delay = r2(0.12 + idx * 0.24);
     texts.push(h, dateStr, ...lines);
 
     // Commit square node
-    body += sq(50, y - 8, 16, idx === 0 ? t.squares[4] : t.squares[3], 0.15 + idx * 0.25, 4, 'tile');
+    body += sq(50, y - 8, 16, idx === 0 ? t.squares[4] : t.squares[3], delay, 4, 'tile');
+    body += `<g class="reveal" style="animation-delay:${delay}s">`;
     // Commit hash
     body += txt(82, y + 4, h, 12.5, 'accent', 700);
 
@@ -409,6 +411,7 @@ function renderAboutCard(themeName) {
     const pillX = 1242 - pillW;
     body += `<rect x="${pillX}" y="${y - 12}" width="${pillW}" height="24" rx="6" fill="${t.squares[0]}"/>`;
     body += txt(pillX + pillW / 2, y + 4, dateStr, 11, 'muted', 700, ' text-anchor="middle"');
+    body += `</g>`;
   });
 
   return { w: 1280, h: 416, body, text: texts.join(' ') };
@@ -450,7 +453,7 @@ function renderStackCard(themeName) {
 
     const labelSize = label.length > 14 ? 9 : 10.5;
     body +=
-      `<g class="flip" style="--d:${r2(delay)}s">` +
+      `<g class="flip" style="animation-delay:${r2(delay)}s">` +
       `<rect x="${r2(x)}" y="${r2(y)}" width="${tileW}" height="${tileH}" rx="12" fill="${t.card}" stroke="${t.border}" stroke-width="1.5"/>` +
       `<rect x="${r2(x + tileW - 14)}" y="${r2(y + 10)}" width="5" height="5" rx="1.5" fill="${t.squares[2]}"/>` +
       `<g transform="translate(${r2(iconX)} ${r2(iconY)}) scale(${iconScale})">${icon.markup}</g>` +
@@ -764,7 +767,7 @@ function renderProjectCard(themeName, project, index) {
   tags.forEach((tag, j) => {
     const tagW = Math.max(84, tag.length * 8.2 + 28);
     body +=
-      `<g class="reveal" style="--d:${r2(0.15 + j * 0.14)}s">` +
+      `<g class="reveal" style="animation-delay:${r2(0.15 + j * 0.14)}s">` +
       `<rect x="${r2(tagX)}" y="172" width="${r2(tagW)}" height="28" rx="7" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1"/>` +
       txt(tagX + tagW / 2, 190, tag, 10.5, 'text', 700, ' text-anchor="middle"') +
       `</g>`;
@@ -783,7 +786,7 @@ function renderLinkCard(themeName, link, index) {
 
   let body =
     `<rect x="18" y="18" width="56" height="56" rx="12" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1.2"/>` +
-    `<g class="flip" style="--d:${r2(index * 0.12)}s"><g transform="translate(32 32) scale(1.16)">${icon.markup}</g></g>` +
+    `<g class="flip" style="animation-delay:${r2(index * 0.12)}s"><g transform="translate(32 32) scale(1.16)">${icon.markup}</g></g>` +
     txt(88, 43, link.label, 14.5, 'text', 700) +
     txt(88, 63, sub.length > 21 ? `${sub.slice(0, 20)}…` : sub, 10.5, 'muted', 400);
 
@@ -827,6 +830,9 @@ function validateSvg(svg, filePath, expectedW, expectedH) {
     throw new Error(`Missing embedded JetBrains Mono font in ${filePath}`);
   }
   const withoutBase64 = svg.replace(/data:font\/woff2;base64,[A-Za-z0-9+/=]+/g, '');
+  if (/<<<<<<<|=======|>>>>>>>/.test(withoutBase64)) {
+    throw new Error(`Found merge conflict marker in ${filePath}`);
+  }
   if (/\bNaN\b|\bundefined\b/.test(withoutBase64)) {
     throw new Error(`Found NaN/undefined in ${filePath}`);
   }
