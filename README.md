@@ -1,4 +1,4 @@
-<!-- Animated profile cards are generated from profile/config.json. Run npm install && npm run render. -->
+<!-- Generated SVG cards. Keep the profile/cards folder alongside this README. -->
 <div align="center">
 
 <picture>
@@ -51,29 +51,27 @@
   <img src="profile/cards/light/projects-heading.svg" alt="Selected projects heading" width="100%" />
 </picture>
 
-<table><tr><td width="49%"><a href="https://github.com/YOUR_GITHUB_USERNAME/pharmacia-kuwait"><picture></td><td width="49%">  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-1.svg"></td></tr><tr><td width="49%">  <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-1.svg"></td><td width="49%">  <img src="profile/cards/light/project-1.svg" alt="Pharmacia Kuwait: A healthcare-focused digital experience with a clean, user-friendly interface." width="100%" /></td></tr></table>
+<table><tr><td width="49%"><a href="https://github.com/Mustafa-Lowna/Web-Design-Practice"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-1.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-1.svg">
+  <img src="profile/cards/light/project-1.svg" alt="Web-Design-Practice: A collection of web design practice projects built with HTML and CSS." width="100%" />
+</picture></a></td><td width="49%"><a href="https://github.com/Mustafa-Lowna/Urban-Skills-Institute"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-2.svg">
+  <img src="profile/cards/light/project-2.svg" alt="Urban-Skills-Institute: A website project for Urban Skills Institute, focused on presenting its learning offering." width="100%" />
+</picture></a></td></tr></table>
 
 <div align="center">
 
-<span style="display:inline-block;width:23%;"><a href="https://instagram.com/YOUR_INSTAGRAM"><picture>
+<span style="display:inline-block;width:46%;"><a href="https://github.com/Mustafa-Lowna"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-1.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-1.svg">
-  <img src="profile/cards/light/link-1.svg" alt="Instagram profile link" width="100%" />
+  <img src="profile/cards/light/link-1.svg" alt="GitHub link" width="100%" />
 </picture></a></span>
-<span style="display:inline-block;width:23%;"><a href="https://github.com/YOUR_GITHUB_USERNAME"><picture>
+<span style="display:inline-block;width:46%;"><a href="https://www.mustafalowna.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-2.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-2.svg">
-  <img src="profile/cards/light/link-2.svg" alt="GitHub profile link" width="100%" />
-</picture></a></span>
-<span style="display:inline-block;width:23%;"><a href="https://linkedin.com/in/YOUR_LINKEDIN"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-3.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-3.svg">
-  <img src="profile/cards/light/link-3.svg" alt="LinkedIn profile link" width="100%" />
-</picture></a></span>
-<span style="display:inline-block;width:23%;"><a href="mailto:YOUR_EMAIL@example.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-4.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-4.svg">
-  <img src="profile/cards/light/link-4.svg" alt="Email profile link" width="100%" />
+  <img src="profile/cards/light/link-2.svg" alt="Portfolio link" width="100%" />
 </picture></a></span>
 
 </div>
