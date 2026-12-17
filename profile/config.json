@@ -1,81 +1,131 @@
 {
   "githubUsername": "Mustafa-Lowna",
-  "name": "ML",
-  "fullName": "Mustafa Lowna",
-  "role": "Full-Stack Developer & Digital Creator building premium web experiences",
+  "githubRepository": "Mustafa-Lowna/Mustafa-Lowna",
+  "fullName": "MUSTAFA LOWNA",
+  "role": "Full-Stack Developer, Web Designer, Graphic Designer & Digital Creator",
+  "bio": "I build premium websites, modern user interfaces, digital experiences, and creative brand identities.",
   "location": "Mangalore, Karnataka, India",
+  "website": "https://www.mustafalowna.com",
   "startedYear": 2024,
   "accent": "red",
+  "photo": {
+    "source": "profile/assets/Profile Pic.png",
+    "processed": "profile/assets/my-photo.jpg"
+  },
+  "animation": {
+    "durationSeconds": 12
+  },
   "about": [
     {
-      "message": "Building premium, responsive web experiences and creative digital products",
-      "date": "Now"
+      "message": "Currently building premium web experiences, modern interfaces, and creative digital projects.",
+      "date": "Present"
     },
     {
-      "message": "Exploring full-stack engineering, modern UI systems and scalable applications",
-      "date": "This week"
+      "message": "Learning advanced full-stack development, JavaScript ecosystems, React, Next.js, TypeScript, and backend technologies.",
+      "date": "Ongoing"
     },
     {
-      "message": "Shipped websites, brand identities and digital design projects for clients",
-      "date": "Last month"
+      "message": "Shipped website design projects, including Urban Skills Institute, Pharmacia Kuwait, and various branding and graphic design projects.",
+      "date": "2024 - 2026"
     },
     {
-      "message": "Started my journey in web design, development and digital creativity",
+      "message": "Started my development and creative journey in 2024.",
       "date": "2024"
     }
   ],
   "stack": [
-    "HTML5",
-    "CSS3",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Tailwind CSS",
-    "Node.js",
-    "Express",
-    "MongoDB",
-    "PostgreSQL",
-    "Docker",
-    "Git",
-    "GitHub",
-    "Adobe Illustrator",
-    "Adobe Photoshop"
+    { "name": "HTML5", "category": "Development" },
+    { "name": "CSS3", "category": "Development" },
+    { "name": "JavaScript", "category": "Development" },
+    { "name": "TypeScript", "category": "Development" },
+    { "name": "React.js", "category": "Development" },
+    { "name": "Next.js", "category": "Development" },
+    { "name": "Node.js", "category": "Development" },
+    { "name": "Express.js", "category": "Development" },
+    { "name": "MongoDB", "category": "Development" },
+    { "name": "PostgreSQL", "category": "Development" },
+    { "name": "Tailwind CSS", "category": "Development" },
+    { "name": "Bootstrap", "category": "Development" },
+    { "name": "Docker", "category": "Development" },
+    { "name": "Git", "category": "Development" },
+    { "name": "GitHub", "category": "Development" },
+    { "name": "REST APIs", "category": "Development" },
+    { "name": "Adobe Illustrator", "category": "Creative Design" },
+    { "name": "Adobe Photoshop", "category": "Creative Design" },
+    { "name": "CorelDRAW", "category": "Creative Design" },
+    { "name": "Canva", "category": "Creative Design" },
+    { "name": "Figma", "category": "Creative Design" },
+    { "name": "UI/UX Design", "category": "Creative Design" }
   ],
   "projects": [
     {
       "name": "Web-Design-Practice",
       "url": "https://github.com/Mustafa-Lowna/Web-Design-Practice",
-      "description": "A collection of web design practice projects built with HTML and CSS.",
+      "description": "These files contain web design practice using HTML and CSS.",
       "language": "HTML",
-      "tags": [
-        "HTML",
-        "CSS",
-        "Web Design"
-      ]
+      "languageColor": "#e34c26",
+      "tags": ["HTML", "CSS", "Web Design"]
     },
     {
       "name": "Urban-Skills-Institute",
       "url": "https://github.com/Mustafa-Lowna/Urban-Skills-Institute",
-      "description": "A website project for Urban Skills Institute, focused on presenting its learning offering.",
+      "description": "Urban Skills Institute website project presenting learning and training programs.",
       "language": "CSS",
-      "tags": [
-        "Education",
-        "Web Design",
-        "Frontend"
-      ]
+      "languageColor": "#663399",
+      "tags": ["CSS", "HTML", "Web Design"]
+    },
+    {
+      "name": "Pharmacia-Kuwait",
+      "url": "https://github.com/Mustafa-Lowna/Pharmacia-Kuwait",
+      "description": "Pharmacia Kuwait website project built with HTML, CSS, and JavaScript.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "tags": ["HTML", "JavaScript", "CSS"]
+    },
+    {
+      "name": "React-Practice",
+      "url": "https://github.com/Mustafa-Lowna/React-Practice",
+      "description": "React practice files exploring component architecture and TypeScript patterns.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["TypeScript", "React", "UI"]
     }
   ],
   "links": [
     {
+      "slug": "github",
       "label": "GitHub",
+      "handle": "@Mustafa-Lowna",
       "url": "https://github.com/Mustafa-Lowna",
       "icon": "github"
     },
     {
+      "slug": "portfolio",
       "label": "Portfolio",
+      "handle": "mustafalowna.com",
       "url": "https://www.mustafalowna.com",
-      "icon": "globe"
+      "icon": "portfolio"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/mustafa-lowna",
+      "url": "https://www.linkedin.com/in/mustafa-lowna/",
+      "icon": "linkedin"
+    },
+    {
+      "slug": "instagram",
+      "label": "Instagram",
+      "handle": "Configure in config.json",
+      "url": null,
+      "icon": "instagram"
+    },
+    {
+      "slug": "email",
+      "label": "Email",
+      "handle": "Configure in config.json",
+      "url": null,
+      "icon": "email"
     }
   ],
   "theme": {

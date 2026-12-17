@@ -1,10 +1,13 @@
-# GitHub profile README setup
+# Animated GitHub Profile README Setup
 
-1. Upload **all files and folders** from this project into the root of `Mustafa-Lowna/Mustafa-Lowna`. Do not upload only the loose files. Keep the `profile/` and `.github/` folders.
-2. `README.md` must remain in the repository root.
-3. No personal photo is needed. The header uses an abstract square-grid monogram.
-4. The generated SVG cards are already included in `profile/cards/light/` and `profile/cards/dark/`.
-5. To regenerate later, run `npm install` and `npm run render`.
-6. For real GitHub metrics locally, set `GITHUB_TOKEN` and run `npm run build`. Without a token, sample values are visibly labelled.
-
-The GitHub Actions workflow uses the built-in `GITHUB_TOKEN` with `contents: write`. It refreshes cards daily, on manual dispatch, and when files under `profile/` change (excluding generated cards).
+1. All profile details, stack items, projects, social links, theme colors, and photo paths live in `profile/config.json`.
+2. Original photograph is preserved at `profile/assets/Profile Pic.png`, and the Sharp-cropped portrait asset is generated at `profile/assets/my-photo.jpg`.
+3. Install pinned dependencies with `npm ci` (or `npm install`).
+4. Fetch live GitHub GraphQL metrics (optional locally, automatic in GitHub Actions):
+   - Set `GITHUB_TOKEN` in your environment and run `npm run fetch` (writes `profile/data/github.json`, which is gitignored).
+   - Without `GITHUB_TOKEN`, the renderer automatically uses clearly labelled sample data.
+5. Render all light and dark animated SVG cards and regenerate `README.md`:
+   - `npm run render`
+6. Preview locally in Light and Dark themes:
+   - `npm run preview` and open `http://localhost:4173`.
+7. The GitHub Actions workflow `.github/workflows/profile-cards.yml` refreshes cards daily (`cron`), on manual `workflow_dispatch`, and on pushes to `profile/**` (ignoring `profile/cards/**` and `profile/data/**`).
